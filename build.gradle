@@ -1,0 +1,20 @@
+plugins {
+    id 'fabric-loom' version '1.6.12'
+}
+
+version = project.findProperty("mod_version") ?: "0.1.0"
+group = project.findProperty("maven_group") ?: "com.example"
+archivesBaseName = project.findProperty("archives_base_name") ?: "happy-client"
+
+repositories {
+    mavenCentral()
+    maven { url "https://maven.fabricmc.net/" }
+    maven { url "https://maven.terraformersmc.com/" }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.findProperty("minecraft_version") ?: '1.20.1'}"
+    mappings "net.fabricmc:yarn:${project.findProperty("yarn_mappings") ?: '1.20.1+build.1'}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.findProperty("loader_version") ?: '0.14.22'}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.findProperty("fabric_version") ?: '0.88.0+1.20.1'}"
+}

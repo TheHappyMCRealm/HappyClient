@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "happyclient",
+  "version": "${version}",
+  "name": "Happy Client",
+  "description": "A professional Minecraft client focused on performance, customization, and cosmetics.",
+  "authors": [
+    "TheHappyMCRealm"
+  ],
+  "contact": {
+    "homepage": "https://github.com/TheHappyMCRealm/HappyClient",
+    "sources": "https://github.com/TheHappyMCRealm/HappyClient"
+  },
+  "license": "MIT",
+  "icon": "assets/happyclient/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.thehappymcrealm.happyclient.HappyClient"
+    ]
+  },
+  "mixins": [
+    "happyclient.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.7",
+    "fabric": "*",
+    "minecraft": "~1.20.1"
+  },
+  "suggests": {
+  }
+}
